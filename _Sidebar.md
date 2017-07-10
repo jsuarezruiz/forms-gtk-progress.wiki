@@ -1,6 +1,8 @@
-* Home
-* Getting Started
-* Status
-* Gallery
-* Faq
-* How to Contribute
+### * Home
+### * Getting Started
+### * Platform Support
+### * Status
+### * Gallery
+### * Faq
+### * Roadmap
+### * How to Contribute
