@@ -2,7 +2,9 @@
 
 The purpose of this repository is show the status of the **GTK backend of Xamarin.Forms**. The GTK backend adds support for new platforms like Linux using **Gtk#**. 
 
+<p align="center">
 ![](https://raw.githubusercontent.com/jsuarezruiz/forms-gtk-progress/master/images/xamagongtk.png)
+</p>
 
 Gtk# is a Graphical User Interface Toolkit for Mono and .Net. The project binds the gtk+ toolkit and assorted GNOME libraries, enabling fully native graphical Gnome application development using the Mono and .Net development frameworks.
 
