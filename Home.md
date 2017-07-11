@@ -14,20 +14,20 @@ Curently, the GTK Backend allows to develop applications, but it is still in dev
 
 ## Platform Support
 
-The Xamarin.Forms GTK backend adds support for **[Linux, MacOS and Windows](Platform Support.md)**.
+The Xamarin.Forms GTK backend adds support for **[Linux, MacOS and Windows](wiki/Platform-Support)**.
 
 ## Roadmap
 
-[When](Roadmap.md) will it be available?. 
+[When](wiki/Roadmap) will it be available?. 
 
 ## Gallery
 
 ![](Images/gtk-backend.png)
-Looks good?. In the **[gallery](Gallery.md)** section you have a huge variety of screenshots on different platforms (Linux, MacOS & Windows) and devices (Laptops, Desktops or Raspberry Pis).
+Looks good?. In the **[gallery](wiki/Gallery)** section you have a huge variety of screenshots on different platforms (Linux, MacOS & Windows) and devices (Laptops, Desktops or Raspberry Pis).
 
 ## Faq
 
-Still with doubts or questions?. Do not worry, we have prepared a complete **[Faq](Faq.md)** answering the most common doubts.
+Still with doubts or questions?. Do not worry, we have prepared a complete **[Faq](wiki/Faq)** answering the most common doubts.
 
 ## Feedback
 
@@ -35,4 +35,4 @@ Please use **GitHub issues** for questions, comments, feature requests, or if wo
 
 ## How to Contribute
 
-Are you interesting?. You can **[contribute](How-Contribute.md)**!.
+Are you interesting?. You can **[contribute](wiki/How-Contribute)**!.
