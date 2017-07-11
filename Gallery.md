@@ -2,7 +2,7 @@
 
 ## Linux
 
-![Connect 2016 Demo running on Raspbian](images/bikesharing-pi.png)
+![Connect 2016 Demo running on Raspbian](https://raw.githubusercontent.com/jsuarezruiz/forms-gtk-progress/master/images/bikesharing-pi.png)
 
 ![Sample Calculator running on Raspbian](images/calculator-pi.png)
 
