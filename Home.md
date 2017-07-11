@@ -35,4 +35,4 @@ Please use **GitHub issues** for questions, comments, feature requests, or if wo
 
 ## How to Contribute
 
-Are you interesting?. You can **[contribute](How to Contribute.md)**!.
+Are you interesting?. You can **[contribute](How-Contribute.md)**!.
