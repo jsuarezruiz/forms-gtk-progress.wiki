@@ -1,13 +1,25 @@
+# Gallery
+
 ## Linux
 
-![](Images/calculator-pi.png)
+![Connect 2016 Demo running on Raspbian](images/bikesharing-pi.png)
 
-![](Images/bikesharing-pi.png)
+![Sample Calculator running on Raspbian](images/calculator-pi.png)
+
+![Sample Calculator running on Raspbian](images/tipcalc-raspbian.gif)
+
+![Sample Calculator running on Raspbian](images/map-zooms-linux.gif)
 
 ## MacOS
 
 ## Windows
 
-![](Images/xuzzle-windows.png)
+![Xuzzle demo running on Windows](images/imagewraplayout.gif)
 
-![](Images/bikesharing-windows.png)
+![Xuzzle demo running on Windows](images/xuzzle-windows.png)
+
+![Connect 2016 Demo running on Windows](images/bikesharing-windows.gif)
+
+![Connect 2016 Demo running on Windows](images/bikesharing-windows.png)
+
+![Localization](images/location-windows.png)
