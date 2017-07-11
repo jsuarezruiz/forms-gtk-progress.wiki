@@ -21,8 +21,7 @@ The Xamarin.Forms GTK backend adds support for **[Linux, MacOS and Windows](wiki
 [When](wiki/Roadmap) will it be available?. 
 
 ## Gallery
-
-![](../Images/gtk-backend.png)
+![](https://raw.githubusercontent.com/jsuarezruiz/forms-gtk-progress/master/images/xamagongtk.png)
 Looks good?. In the **[gallery](wiki/Gallery)** section you have a huge variety of screenshots on different platforms (Linux, MacOS & Windows) and devices (Laptops, Desktops or Raspberry Pis).
 
 ## Faq
