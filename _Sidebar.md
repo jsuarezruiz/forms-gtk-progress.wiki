@@ -5,4 +5,5 @@
 * [Gallery](https://github.com/jsuarezruiz/forms-gtk-progress/blob/master/Gallery.md)
 * [Faq](https://github.com/jsuarezruiz/forms-gtk-progress/blob/master/Faq.md)
 * [Roadmap](https://github.com/jsuarezruiz/forms-gtk-progress/blob/master/Roadmap.md)
+* [How Compile](https://github.com/jsuarezruiz/forms-gtk-progress/blob/master/How-Compile.md)
 * [How to Contribute](https://github.com/jsuarezruiz/forms-gtk-progress/blob/master/How-Contribute.md)
