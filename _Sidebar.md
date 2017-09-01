@@ -2,6 +2,7 @@
 * [Getting Started](https://github.com/jsuarezruiz/forms-gtk-progress/blob/master/Getting-Started.md)
 * [Platform Support](https://github.com/jsuarezruiz/forms-gtk-progress/blob/master/Platform-Support.md)
 * [Status](https://github.com/jsuarezruiz/forms-gtk-progress/blob/master/Status.md)
+* [Issues & Pending](https://github.com/jsuarezruiz/forms-gtk-progress/blob/master/Issues-Pending.md)
 * [Gallery](https://github.com/jsuarezruiz/forms-gtk-progress/blob/master/Gallery.md)
 * [Faq](https://github.com/jsuarezruiz/forms-gtk-progress/blob/master/Faq.md)
 * [Roadmap](https://github.com/jsuarezruiz/forms-gtk-progress/blob/master/Roadmap.md)
